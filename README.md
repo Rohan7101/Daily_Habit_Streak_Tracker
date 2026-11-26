@@ -1,16 +1,37 @@
-# React + Vite
+# Daily Habit Streak Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+This is a simple habit tracking application made using React.js.
 
-Currently, two official plugins are available:
+It helps users track their daily habits from Monday to Sunday. Users can mark a habit as completed using checkboxes and see their streak count.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add and display daily habits.
+- Check or uncheck habits for each day.
+- Completed habit names turn green.
+- Streak count is updated automatically.
+- Each habit has its own streak.
 
-## React Compiler
+## Technologies Used
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Run
+1. Download or open the project folder.
+2. Open the terminal in VS Code.
+3. Run `npm install`.
+4. Run `npm run dev`.
+5. Open the local URL shown in the terminal.
 
-## Expanding the ESLint configuration
+## Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Application View
+![alt text](image.png)
+
+### 2. Habit Tracking View
+![alt text](image-1.png)
+![alt text](image-2.png)
+## Conclusion
+This project helped me understand React components, props, useState, and event handling. It also gave me practice in building a simple interactive application.
